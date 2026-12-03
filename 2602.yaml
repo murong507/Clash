@@ -9,11 +9,6 @@ dns:
   nameserver:
     - 119.29.29.29
     - 223.5.5.5
-  fallback:
-    - 8.8.8.8
-    - 8.8.4.4
-    - tls://1.0.0.1:853
-    - tls://dns.google:853
 
 proxies:
   - {"name":"🇭🇰 香港 01 1","server":"xiaozhu4.kumao62654.com","port":49213,"type":"trojan","password":"0c14995f-c250-4923-92a8-542de3c4567b","sni":"www.itunes.com","skip-cert-verify":true,"tfo":true}
