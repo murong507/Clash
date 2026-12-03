@@ -9,11 +9,6 @@ dns:
   nameserver:
     - 119.29.29.29
     - 223.5.5.5
-  fallback:
-    - 8.8.8.8
-    - 8.8.4.4
-    - tls://1.0.0.1:853
-    - tls://dns.google:853
 
 proxies:
   - {"name":"🇭🇰 HK-VIP-5R","server":"sfu.gosthk.site","port":"57180","type":"anytls","password":"875b9445-b9d0-4d35-9cba-45b734009352","udp":true,"sni":"sfu.gosthk.site","skip-cert-verify":false}
