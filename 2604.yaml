@@ -22,7 +22,8 @@ proxies:
   - {"name":"🇭🇰 香港 04","type":"anytls","server":"5641sdds.df6h451rh.xin","port":443,"password":"0324fbc29561","sni":"images.ctfassets.net","skip-cert-verify":true}
   - {"name":"🇭🇰 香港 05","type":"anytls","server":"sfu.gosthk.site","port":57180,"password":"d2c5a17f-05a9-4fb4-8e22-d1a045440b53","udp":true,"sni":"sfu.gosthk.site","skip-cert-verify":false}
   - {"name":"🇭🇰 香港 06","type":"anytls","server":"sfu.gosthk.site","port":57180,"password":"0832d062-6fc6-46ff-bd81-1f0e83febf23","udp":true,"sni":"sfu.gosthk.site","skip-cert-verify":false}
-  
+
+proxy-groups:
 - name: 节点选择
   type: select
   proxies:  
