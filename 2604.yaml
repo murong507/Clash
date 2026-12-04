@@ -11,37 +11,30 @@ dns:
     - 223.5.5.5
 
 proxies:
-  - {name: 🇭🇰 香港 A1, server: 95.40.154.240, port: 443, type: trojan, password: 73bcd72f-9545-4cb8-8daf-7d004501880d, sni: xuanyuan507.pages.dev, skip-cert-verify: false, network: ws, udp: true, ws-opts: {path: /proxyip=ProxyIP.HK.CMLiussss.net, headers: {Host: xuanyuan507.pages.dev}}}
-  - {name: 🇭🇰 香港 A2, server: 18.166.210.93, port: 443, type: trojan, password: 73bcd72f-9545-4cb8-8daf-7d004501880d, sni: xuanyuan507.pages.dev, skip-cert-verify: false, network: ws, udp: true, ws-opts: {path: /proxyip=ProxyIP.HK.CMLiussss.net, headers: {Host: xuanyuan507.pages.dev}}}
-  - {name: 🇭🇰 香港 A3, server: 43.198.242.82, port: 8443, type: trojan, password: 73bcd72f-9545-4cb8-8daf-7d004501880d, sni: xuanyuan507.pages.dev, skip-cert-verify: false, network: ws, udp: true, ws-opts: {path: /proxyip=ProxyIP.HK.CMLiussss.net, headers: {Host: xuanyuan507.pages.dev}}}
-  - {name: 🇭🇰 香港 A4, server: 43.198.242.82, port: 443, type: trojan, password: 73bcd72f-9545-4cb8-8daf-7d004501880d, sni: xuanyuan507.pages.dev, skip-cert-verify: false, network: ws, udp: true, ws-opts: {path: /proxyip=ProxyIP.HK.CMLiussss.net, headers: {Host: xuanyuan507.pages.dev}}}
-  - {name: 🇭🇰 香港 A5, server: 18.162.46.227, port: 443, type: trojan, password: 73bcd72f-9545-4cb8-8daf-7d004501880d, sni: xuanyuan507.pages.dev, skip-cert-verify: false, network: ws, udp: true, ws-opts: {path: /proxyip=ProxyIP.HK.CMLiussss.net, headers: {Host: xuanyuan507.pages.dev}}}
-  - {name: 🇭🇰 香港 A6, server: 216.195.213.239, port: 1891, type: trojan, password: 73bcd72f-9545-4cb8-8daf-7d004501880d, sni: xuanyuan507.pages.dev, skip-cert-verify: false, network: ws, udp: true, ws-opts: {path: /proxyip=ProxyIP.HK.CMLiussss.net, headers: {Host: xuanyuan507.pages.dev}}}
+  - {name: 🇭🇰 香港 A1, server: jebsen.com, port: 443, type: trojan, password: 73bcd72f-9545-4cb8-8daf-7d004501880d, sni: xuanyuan507.pages.dev, skip-cert-verify: false, network: ws, ws-opts: {path: /proxyip=ProxyIP.HK.CMLiussss.net, headers: {Host: xuanyuan507.pages.dev}}}
+  - {name: 🇭🇰 香港 A2, server: www.hthkh.com, port: 443, type: trojan, password: 73bcd72f-9545-4cb8-8daf-7d004501880d, sni: xuanyuan507.pages.dev, skip-cert-verify: false, network: ws, ws-opts: {path: /proxyip=ProxyIP.HK.CMLiussss.net, headers: {Host: xuanyuan507.pages.dev}}}
+  - {name: 🇭🇰 香港 A3, server: www.caritas.org.hk, port: 443, type: trojan, password: 73bcd72f-9545-4cb8-8daf-7d004501880d, sni: xuanyuan507.pages.dev, skip-cert-verify: false, network: ws, ws-opts: {path: /proxyip=ProxyIP.HK.CMLiussss.net, headers: {Host: xuanyuan507.pages.dev}}}
+  - {name: 🇭🇰 香港 A4, server: www.aeon.com.hk, port: 443, type: trojan, password: 73bcd72f-9545-4cb8-8daf-7d004501880d, sni: xuanyuan507.pages.dev, skip-cert-verify: false, network: ws, ws-opts: {path: /proxyip=ProxyIP.HK.CMLiussss.net, headers: {Host: xuanyuan507.pages.dev}}}
+  - {name: 🇭🇰 香港 A5, server: news.cathaypacific.com, port: 443, type: trojan, password: 73bcd72f-9545-4cb8-8daf-7d004501880d, sni: xuanyuan507.pages.dev, skip-cert-verify: false, network: ws, ws-opts: {path: /proxyip=ProxyIP.HK.CMLiussss.net, headers: {Host: xuanyuan507.pages.dev}}}
+  - {name: 🇭🇰 香港 A6, server: www.mplus.org.hk, port: 443, type: trojan, password: 73bcd72f-9545-4cb8-8daf-7d004501880d, sni: xuanyuan507.pages.dev, skip-cert-verify: false, network: ws, ws-opts: {path: /proxyip=ProxyIP.HK.CMLiussss.net, headers: {Host: xuanyuan507.pages.dev}}}
+  - {name: 🇭🇰 香港 A7, server: cyberport.com.hk, port: 443, type: trojan, password: 73bcd72f-9545-4cb8-8daf-7d004501880d, sni: xuanyuan507.pages.dev, skip-cert-verify: false, network: ws, ws-opts: {path: /proxyip=ProxyIP.HK.CMLiussss.net, headers: {Host: xuanyuan507.pages.dev}}}
   
-  - {name: 🇭🇰 香港 B1, type: anytls, server: ibsdsf.df6h451rh.xin, port: 443, password: 2902c46c8493, tls: true, udp: true, servername: docs.microsoft.com, sni: docs.microsoft.com, skip-cert-verify: true}
-  - {name: 🇭🇰 香港 B2, type: anytls, server: ibsdsf.df6h451rh.xin, port: 443, password: 2902c46c8493, tls: true, udp: true, servername: docs.microsoft.com, sni: docs.microsoft.com, skip-cert-verify: true}
-  - {name: 🇭🇰 香港 B3, type: anytls, server: ibsdsf.df6h451rh.xin, port: 443, password: 2902c46c8493, udp: true, sni: docs.microsoft.com, client-fingerprint: chrome, skip-cert-verify: true}  
-  - {name: 🇭🇰 香港 B4, type: anytls, server: 5641sdds.df6h451rh.xin, port: 443, password: 0324fbc29561, udp: true, sni: images.ctfassets.net, skip-cert-verify: true}
-  - {name: 🇭🇰 香港 B5, type: anytls, server: sfu.gosthk.site, port: 57180, password: d2c5a17f-05a9-4fb4-8e22-d1a045440b53, udp: true, sni: sfu.gosthk.site, skip-cert-verify: false}
-  - {name: 🇭🇰 香港 B6, type: anytls, server: sfu.gosthk.site, port: 57180, password: 0832d062-6fc6-46ff-bd81-1f0e83febf23, udp: true, sni: sfu.gosthk.site, skip-cert-verify: false}
+  - {name: 🇭🇰 香港 B1, server: 162.159.158.235, port: 443, type: vless, uuid: 73bcd72f-9545-4cb8-8daf-7d004501880d, tls: true, skip-cert-verify: false, servername: xuanyuan507.pages.dev, client-fingerprint: chrome, network: ws, ws-opts: {path: /proxyip=ProxyIP.HK.CMLiussss.net, headers: {Host: xuanyuan507.pages.dev}}}
+  - {name: 🇭🇰 香港 B2, server: 162.159.138.59, port: 2087, type: vless, uuid: 73bcd72f-9545-4cb8-8daf-7d004501880d, tls: true, skip-cert-verify: false, servername: xuanyuan507.pages.dev, client-fingerprint: chrome, network: ws, ws-opts: {path: /proxyip=ProxyIP.HK.CMLiussss.net, headers: {Host: xuanyuan507.pages.dev}}}
 
 proxy-groups:
 - name: 节点选择
   type: select
-  proxies:
-    - 🇭🇰 香港 A1
-    - 🇭🇰 香港 A2
-    - 🇭🇰 香港 A3
-    - 🇭🇰 香港 A4
-    - 🇭🇰 香港 A5
-    - 🇭🇰 香港 A6
-    
-    - 🇭🇰 香港 B1
-    - 🇭🇰 香港 B2
-    - 🇭🇰 香港 B3
-    - 🇭🇰 香港 B4
-    - 🇭🇰 香港 B5
-    - 🇭🇰 香港 B6
+  proxies:  
+      - 🇭🇰 香港 A1
+      - 🇭🇰 香港 A2
+      - 🇭🇰 香港 A3
+      - 🇭🇰 香港 A4
+      - 🇭🇰 香港 A5
+      - 🇭🇰 香港 A6
+      
+      - 🇭🇰 香港 B1
+      - 🇭🇰 香港 B2
 
 rules:
 - DOMAIN-SUFFIX,appspot.com,节点选择
