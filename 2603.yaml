@@ -1,14 +1,63 @@
-port: 7890
-socks-port: 7891
-allow-lan: true
+mixed-port: 7890
+allow-lan: false
 mode: rule
-log-level: info
-external-controller: 0.0.0.0:9090
+log-level: error
+unified-delay: true
+tcp-concurrent: true
+sniffer:
+  enable: false
+  force-dns-mapping: false
+  parse-pure-ip: false
+  override-destination: false
+  sniff:
+    HTTP:
+      ports:
+      - 80
+      - 8080-8880
+      override-destination: true
+    TLS:
+      ports:
+      - 443
+      - 8443
+  skip-domain:
+  - Mijia Cloud
+  - +.apple.com
+  - +.icloud.com
 dns:
   enable: true
+  ipv6: true
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  fake-ip-range6: fdfe:dcba:9876::1/64
+  respect-rules: true
+  use-hosts: true
+  listen: 127.0.0.1:7874
+  default-nameserver:
+  - 223.5.5.5
+  - 119.29.29.29
+  - 114.114.114.114
+  proxy-server-nameserver:
+  - https://cnn.smilegatecc.com:44443/2b0133bf1c0b4e48/4f5c63f13c3696b816d56f3cbf0e365e3ca766bb8a433651af2028f912ab8f75
+  - https://152.32.186.229:44443/dns-query/4f5c63f13c3696b816d56f3cbf0e365e3ca766bb8a433651af2028f912ab8f75
+  - https://hkd.smilegatecc.com:44443/dns-query/4f5c63f13c3696b816d56f3cbf0e365e3ca766bb8a433651af2028f912ab8f75
+  - https://45.137.180.191:44443/dns-query/4f5c63f13c3696b816d56f3cbf0e365e3ca766bb8a433651af2028f912ab8f75
+  - https://cfd.smilegatecc.com/dns-query/4f5c63f13c3696b816d56f3cbf0e365e3ca766bb8a433651af2028f912ab8f75
   nameserver:
-    - 119.29.29.29
-    - 223.5.5.5
+  - https://dns.alidns.com/dns-query
+  - https://doh.pub/dns-query
+  - https://223.5.5.5/dns-query
+  - https://223.6.6.6/dns-query
+  - 223.5.5.5
+  - 119.29.29.29
+  fake-ip-filter:
+  - '*.lan'
+  - '*.localdomain'
+  - '*.localhost'
+  - '*.test'
+  - '*.local'
+  - ntp.*
+  - '*.ntp.org'
+  - +.pool.ntp.org
 
 proxies:
   - {"name":"🇭🇰 香港 A 01","type":"trojan","server":"vd.fireduocc.com","port":12722,"password":"a6ecf85e-82a1-4b6b-a9fd-d07129fa5f01","udp":true,"skip-cert-verify":true,"sni":"dynamodb.ap-east-1.amazonaws.com","network":tcp}
